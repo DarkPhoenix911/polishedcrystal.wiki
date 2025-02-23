@@ -1,0 +1,7 @@
+- **Caterpie:** 1 HP
+- **Bellsprout:**
+- **Rattata:**
+- **Natu:**
+- **Smeargle:**
+- **Unown:**
+- **Zubat:**
