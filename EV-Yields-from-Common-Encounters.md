@@ -8,5 +8,7 @@
 - **Galarian Mr. Mime**: 2 Speed
 - **Girafarig** 2 Special Attack
 - **Pidgey:** 1 Speed
+- **Pidgeotto:** 2 Speed
 - **Magikarp:** 1 Speed
-- 
+- **Mareep:** 1 Special Attack
+- **Flaafy:** 2 Special Attack
