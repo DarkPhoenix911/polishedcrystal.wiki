@@ -1,7 +1,12 @@
 - **Caterpie:** 1 HP
-- **Bellsprout:**
-- **Rattata:**
-- **Natu:**
-- **Smeargle:**
-- **Unown:**
-- **Zubat:**
+- **Bellsprout:** 1 Attack
+- **Rattata (Both Variations):** 1 Speed
+- **Natu:** 1 Special Attack
+- **Smeargle:** 1 Speed
+- **Unown:** 1 Special Attack, 1 Attack
+- **Zubat:** 1 Speed
+- **Galarian Mr. Mime**: 2 Speed
+- **Girafarig** 2 Special Attack
+- **Pidgey:** 1 Speed
+- **Magikarp:** 1 Speed
+- 
